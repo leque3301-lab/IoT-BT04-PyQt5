@@ -474,6 +474,9 @@ class CuaSoChinh(QWidget):
 
 
 if __name__ == "__main__":
+    # Để print() tiếng Việt không lỗi khi chạy bằng nút Run của VS Code
+    if sys.stdout:
+        sys.stdout.reconfigure(encoding="utf-8")
     app = QApplication(sys.argv)
     cua_so = CuaSoChinh()
     cua_so.show()
